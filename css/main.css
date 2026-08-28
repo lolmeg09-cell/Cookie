@@ -1,0 +1,129 @@
+body {
+  margin: 0px;
+  padding:0px;
+  background-color: #E5E9DE;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+#wrapper{
+  display:flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 20px;
+  width:90%;
+
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  padding: 30px 0;
+  margin: 0 auto;
+}
+
+#navm {
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+#navv,
+#navh {
+  display: flex;
+  align-items: center;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+.box{
+  display: flex;
+  border-radius:40px;
+}
+
+#box1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4bc64;
+  /* width: 873px; */
+  width: 70%;
+  height: 655px;
+}
+
+#sweet{
+  font-size: 150px;
+  font-family: 'dyna';
+  font-weight:bold;
+  color:white;
+  z-index: 2;
+}
+
+#school{
+  font-size: 47px;
+  font-family: 'dyna';
+  font-weight:bold;
+}
+
+#box2{
+  display: flex;
+  justify-content: center;
+  background-color: #89bee1;
+  width: 28%;
+  height: 365px;
+}
+
+#top{
+  font-size: 50px;
+  font-family: 'dyna';
+  font-weight:bold;
+}
+
+#box3{
+  display: flex;
+  justify-content: start;
+  flex-direction: row;
+  background-color: #ffffff;
+  width: 70%;
+  height: 220px;
+}
+
+#box4{
+  display: flex;
+  justify-content: center;
+  position: relative;
+  top: -280px;
+  background-color: #ee9457;
+  width: 28%;
+  height: 497px;
+}
+
+#ev {
+  font-size: 45px;
+  font-family: 'dyna';
+  font-weight:bold;
+}
+
+@font-face {
+  font-family: 'dyna';
+  src: url(../Fonts/DynaPuff/DynaPuff-VariableFont_wdth\,wght.ttf);
+}
+
+#pai {
+  width: 225px;
+}
+
+#cok {
+  width: 300px;
+  z-index: 1;
+}
+
+
